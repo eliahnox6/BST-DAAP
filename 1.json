@@ -1,0 +1,19 @@
+{
+  "name": "Green DAO Environmental Certificate #1",
+  "description": "Certificado ambiental emitido por Green DAO. Este NFT representa una contribución de 35 POL para causas ambientales.",
+  "image": "ipfs://QmSk7qwnPPVffJzqXBb6DXQVW5wMqzSRr3jCvBnup9ostE",
+  "attributes": [
+    {
+      "trait_type": "Donation",
+      "value": "35 POL"
+    },
+    {
+      "trait_type": "IssuedAt",
+      "value": "2026-02-25T12:00:00Z"
+    },
+    {
+      "trait_type": "NFT Type",
+      "value": "Environmental Certificate"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "ethers": "^6.16.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-verify": "^3.0.10"
+  }
+  
+
+}

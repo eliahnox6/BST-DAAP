@@ -1,0 +1,175 @@
+/* ================= BODY ================= */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #352f2f, #62b6ab);
+  color: #e5e7eb;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  transition: background 0.3s ease;
+}
+
+/* ================= HEADER ================= */
+.header {
+  background: rgba(21, 128, 61, 0.95);
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+}
+
+.nav-menu a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 24px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.nav-menu a:hover {
+  color: #facc15;
+  transform: scale(1.05);
+}
+
+/* ================= BUTTONS ================= */
+.btn, button {
+  background: linear-gradient(90deg, #f59e0b, #d97706);
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 20px rgba(245, 158, 11, 0.4);
+}
+
+.btn:hover, button:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 10px 30px rgba(245, 158, 11, 0.6);
+}
+
+/* ================= SECTIONS ================= */
+.donation-section, .info-section, .gallery-section {
+  padding: 50px 20px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  margin: 40px auto;
+  border-radius: 20px;
+  max-width: 700px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.donation-section:hover, .info-section:hover, .gallery-section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 36px rgba(0,0,0,0.5);
+}
+
+/* ================= INPUTS ================= */
+input[type="number"] {
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #4b5563;
+  width: 70%;
+  margin-bottom: 20px;
+  background: rgba(255,255,255,0.05);
+  color: #f9fafb;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+input[type="number"]:focus {
+  outline: none;
+  border-color: #f59e0b;
+  box-shadow: 0 0 10px rgba(245,158,11,0.5);
+}
+
+/* ================= NFT GALLERY ================= */
+#nft-gallery > div {
+  border: 1px solid rgba(255,255,255,0.2);
+  padding: 16px;
+  margin-bottom: 20px;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#nft-gallery > div:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 12px 36px rgba(0,0,0,0.5);
+}
+
+/* ================= ANIMATIONS ================= */
+.reveal {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ================= HAMBURGER MENU ================= */
+#hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+#hamburger span {
+  height: 3px;
+  width: 28px;
+  background: #fff;
+  margin-bottom: 5px;
+  border-radius: 3px;
+  transition: all 0.3s ease;
+}
+
+#hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+#hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+#hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+
+@media screen and (max-width: 768px) {
+  .nav-menu {
+    display: none;
+    flex-direction: column;
+    background: rgba(21, 128, 61, 0.95);
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 200px;
+    border-radius: 12px;
+    padding: 20px;
+  }
+  .nav-menu.active {
+    display: flex;
+  }
+  #hamburger {
+    display: flex;
+  }
+}
+
